@@ -5,7 +5,7 @@ The app's .exe carries the parts below. Their license texts are in [licenses](li
 
 | PART | VERSION | LICENSE | NOTICE |
 |---|---|---|---|
-| tinySA Better Firmware Flasher |  | GPL-3.0-or-later | Copyright © 2026 David Fisk and contributors |
+| tinySA Better Firmware Flasher |  | GPL-3.0-or-later | Copyright © 2026 David Fisk |
 | Python |  | PSF-2.0 |  |
 | OpenSSL (in Python) |  | Apache-2.0 |  |
 | libffi (in Python) |  | MIT | Copyright (c) 1996-2022 Anthony Green, Red Hat, Inc and others |
